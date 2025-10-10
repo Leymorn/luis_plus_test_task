@@ -1,11 +1,22 @@
+@import url('https://fonts.googleapis.com/css2?family=Exo+2:wght@400;600;700&display=swap');
+
 * {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
 }
 
+main {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
 :root {
     --background-color: #f4f6f9;
     --black-color: #000000;
     --primary-gray: #333333;
+    --main-font: 'Exo 2', sans-serif;
 }
